@@ -1,0 +1,1 @@
+curl -H "X-QW-Api-Key: 3316d2b2b35f4beca1ed4b3078189a91" --compressed "https://mh5u9w4aw3.re.qweatherapi.com/v7/weather/now?location=101010100"
